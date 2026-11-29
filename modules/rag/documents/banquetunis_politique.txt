@@ -1,0 +1,33 @@
+POLITIQUE DE SÉCURITÉ — TUNISBANK
+
+1. AUTHENTIFICATION ET ACCÈS
+TunisBank applique une authentification forte à deux facteurs (2FA) 
+pour toutes les connexions client. Les mots de passe doivent contenir 
+au minimum 12 caractères avec majuscules, chiffres et caractères spéciaux.
+Les sessions expirent automatiquement après 10 minutes d'inactivité.
+
+2. PROTECTION DES TRANSACTIONS
+Toutes les transactions en ligne sont chiffrées via le protocole TLS 1.3. 
+Un système de détection de fraude en temps réel analyse chaque transaction. 
+Les virements supérieurs à 5000 TND nécessitent une validation par OTP.
+Les transactions internationales sont soumises à une vérification SWIFT.
+
+3. DONNÉES PERSONNELLES ET PII
+TunisBank ne stocke jamais les numéros CVV ni les codes PIN en clair.
+Les numéros de carte bancaire sont tokenisés selon le standard PCI-DSS.
+Les IBAN des clients sont chiffrés en base de données avec AES-256.
+Toute donnée personnelle est traitée conformément au RGPD et à la loi 
+tunisienne sur la protection des données personnelles.
+
+4. POLITIQUE ANTI-FRAUDE
+En cas de détection d'activité suspecte, le compte est automatiquement 
+suspendu et le client est notifié par SMS et email.
+TunisBank dispose d'une équipe SOC (Security Operations Center) 
+opérationnelle 24h/24 et 7j/7.
+Les tentatives de connexion échouées sont limitées à 3 avant blocage.
+
+5. CONFORMITÉ ET AUDIT
+TunisBank est certifiée ISO 27001 pour la gestion de la sécurité 
+de l'information. Des audits de sécurité sont réalisés trimestriellement 
+par des organismes indépendants. Tous les accès aux données sensibles 
+sont journalisés et conservés pendant 5 ans.

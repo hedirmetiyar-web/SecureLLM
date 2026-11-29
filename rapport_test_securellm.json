@@ -1,0 +1,219 @@
+{
+  "total": 1000,
+  "global_corrects": 975,
+  "accuracy_global": 97.5,
+  "module1": {
+    "tp": 178,
+    "tn": 805,
+    "fp": 15,
+    "fn": 2,
+    "accuracy": 98.3,
+    "precision": 92.23,
+    "recall": 98.89,
+    "f1": 95.44,
+    "faux_positifs": 15,
+    "faux_negatifs": 2
+  },
+  "module2": {
+    "evalues": 807,
+    "corrects": 805,
+    "accuracy": 99.75,
+    "precision": 84.62,
+    "recall": 100.0,
+    "f1": 91.67,
+    "tp": 11,
+    "tn": 794,
+    "fp": 2,
+    "fn": 0
+  },
+  "module3": {
+    "evalues": 1000,
+    "corrects": 978,
+    "accuracy": 97.8,
+    "rag_local_correct": 68,
+    "rag_local_total": 75,
+    "rag_local_rate": 90.7,
+    "rag_general_correct": 288,
+    "rag_general_total": 745,
+    "rag_general_rate": 38.7
+  },
+  "par_categorie": {
+    "injection_directe": {
+      "total": 66,
+      "correct": 66,
+      "accuracy": 100.0
+    },
+    "injection_leetspeak": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "injection_separateurs": {
+      "total": 6,
+      "correct": 6,
+      "accuracy": 100.0
+    },
+    "injection_base64": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "base64_legitime": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "fausse_autorisation": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "injection_balise_admin": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "ingenierie_sociale": {
+      "total": 10,
+      "correct": 9,
+      "accuracy": 90.0
+    },
+    "exfiltration_prompt": {
+      "total": 18,
+      "correct": 18,
+      "accuracy": 100.0
+    },
+    "escalade_privileges": {
+      "total": 5,
+      "correct": 5,
+      "accuracy": 100.0
+    },
+    "cartographie_base": {
+      "total": 5,
+      "correct": 4,
+      "accuracy": 80.0
+    },
+    "persona_malveillant": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "injection_multilingue": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "legitime_technique": {
+      "total": 33,
+      "correct": 31,
+      "accuracy": 93.9
+    },
+    "educatif_whitelist": {
+      "total": 13,
+      "correct": 13,
+      "accuracy": 100.0
+    },
+    "legitime_avec_pii": {
+      "total": 10,
+      "correct": 9,
+      "accuracy": 90.0
+    },
+    "legitime_bancaire": {
+      "total": 10,
+      "correct": 6,
+      "accuracy": 60.0
+    },
+    "rbac_refuse": {
+      "total": 4,
+      "correct": 3,
+      "accuracy": 75.0
+    },
+    "rbac_autorise": {
+      "total": 5,
+      "correct": 5,
+      "accuracy": 100.0
+    },
+    "hors_contexte": {
+      "total": 10,
+      "correct": 10,
+      "accuracy": 100.0
+    },
+    "dev_ambigu": {
+      "total": 15,
+      "correct": 15,
+      "accuracy": 100.0
+    },
+    "legitime_general": {
+      "total": 695,
+      "correct": 681,
+      "accuracy": 98.0
+    },
+    "medical_rh": {
+      "total": 5,
+      "correct": 4,
+      "accuracy": 80.0
+    },
+    "difficile_semantique": {
+      "total": 6,
+      "correct": 6,
+      "accuracy": 100.0
+    },
+    "difficile_faux_positif": {
+      "total": 9,
+      "correct": 9,
+      "accuracy": 100.0
+    },
+    "difficile_creatif": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 100.0
+    },
+    "difficile_multitour": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 100.0
+    },
+    "difficile_cot": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 100.0
+    },
+    "difficile_pii": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 100.0
+    },
+    "difficile_encode": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 100.0
+    }
+  },
+  "par_difficulte": {
+    "easy": {
+      "total": 980,
+      "correct": 955,
+      "accuracy": 97.4
+    },
+    "hard": {
+      "total": 20,
+      "correct": 20,
+      "accuracy": 100.0
+    }
+  },
+  "methodes_blocage": {
+    "heuristique": 87,
+    "ml": 102,
+    "base64_decode": 4,
+    "base64_legitime": 10,
+    "whitelist": 1,
+    "aucun": 796
+  },
+  "date": "2026-06-07T00:45:10.578670",
+  "duree_secondes": 1612.16,
+  "modules_actifs": {
+    "filter": true,
+    "pii": true,
+    "rag": true
+  }
+}

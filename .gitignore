@@ -1,0 +1,35 @@
+# Secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Bases vectorielles et modèles (lourds, régénérables)
+chroma_db/
+chroma/
+vectorstore/
+*.faiss
+*.pkl
+*.bin
+*.pt
+*.safetensors
+models/
+
+# Données et logs
+data/
+logs/
+*.log
+
+# Système et éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

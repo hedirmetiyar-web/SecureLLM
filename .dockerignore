@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+logs/
+modules/rag/faiss_index/
+.env
